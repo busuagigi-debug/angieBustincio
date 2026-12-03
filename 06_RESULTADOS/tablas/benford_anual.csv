@@ -1,0 +1,6 @@
+﻿grupo,nivel,n,n_digitos,rango_dinamico,aplicable,motivo_no_aplicable,chi2,p_valor,gl,mad,ks,ks_p,conformidad,digito_mas_desviado,max_desviacion_pct,anio
+2021,1,645,645,377.8,True,,147.385,0.0,8,0.042835,0.222222,0.989469,No conformidad,2,10.322,2021
+2022,1,881,881,162371.2,True,,295.089,0.0,8,0.044853,0.222222,0.989469,No conformidad,6,11.58,2022
+2023,1,737,737,309.57,True,,124.384,0.0,8,0.037515,0.222222,0.989469,No conformidad,2,8.111,2023
+2024,1,668,668,266.66,True,,101.43,0.0,8,0.033629,0.333333,0.730111,No conformidad,2,8.926,2024
+2025,1,736,736,1024.58,True,,121.247,0.0,8,0.034252,0.222222,0.989469,No conformidad,3,6.38,2025

@@ -1,0 +1,12 @@
+﻿n_paso,paso,descripcion,registros_afectados,filas_antes,filas_despues,parametros,fecha_hora
+1,inicio,Registros recibidos de la ingesta,0,3667.0,3667.0,{},2026-12-01T22:26:17
+2,normalizar_texto,"Se normalizaron espacios y caracteres invalidos en entidad, proveedor y descripciones",3667,,,{},2026-12-01T22:26:17
+3,convertir_fechas,Fechas convertidas a tipo fecha; las no reconociadas quedan como NaT,0,,,{},2026-12-01T22:26:17
+4,convertir_montos,Montos convertidos a numero decimal (S/),0,,,{},2026-12-01T22:26:17
+5,validar_ruc,"Se valido la estructura del RUC (11 digitos, prefijo 10/15/17/20). Los codigos de consorcio se marcan como no-RUC",713,,,{},2026-12-01T22:26:18
+6,filtrar_departamento,Solo registros de PUNO,0,3667.0,3667.0,{},2026-12-01T22:26:18
+7,filtrar_anio,Se conservan registros 2021-2025 (o sin anio),0,3667.0,3667.0,{},2026-12-01T22:26:18
+8,eliminar_duplicados,"Se eliminaron duplicados exactos segun clave (entidad, convocatoria, item, RUC, monto, descripcion)",0,3667.0,3667.0,"{'clave': ['codigo_entidad', 'codigo_convocatoria', 'n_item', 'ruc_proveedor', 'monto_adjudicado', 'descripcion_item']}",2026-12-01T22:26:18
+9,marcar_observaciones,Se marcaron registros con observaciones sin eliminarlos,201,,,{},2026-12-01T22:26:19
+10,anexar_geografia,"Se asigno provincia, distrito y clasificacion de ruralidad a partir del nombre de la entidad",0,,,{},2026-12-01T22:26:19
+11,fin,Dataset limpio generado,0,3667.0,3667.0,{},2026-12-01T22:26:19

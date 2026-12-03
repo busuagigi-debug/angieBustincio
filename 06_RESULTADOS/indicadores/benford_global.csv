@@ -1,0 +1,2 @@
+﻿grupo,nivel,n,n_digitos,rango_dinamico,aplicable,motivo_no_aplicable,chi2,p_valor,gl,mad,ks,ks_p,conformidad,digito_mas_desviado,max_desviacion_pct
+Global,1,3667,3667,272258.99,True,,634.446,0.0,8,0.037436,0.333333,0.730111,No conformidad,2,8.446

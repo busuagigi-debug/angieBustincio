@@ -1,0 +1,2 @@
+﻿red,nodos,municipalidades,proveedores,aristas,densidad_bipartita,componentes_conexas,componente_mayor_nodos,componente_mayor_pct,grado_promedio,grado_maximo,grado_mediano,proveedores_compartidos,pct_proveedores_compartidos,modularidad,comunidades
+global,1843,97,1746,2754,0.016261,2,1839,99.78,2.989,88,1.0,306,17.53,0.8057,37

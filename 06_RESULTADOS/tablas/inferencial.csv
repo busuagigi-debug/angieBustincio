@@ -1,0 +1,13 @@
+﻿prueba,variable,grupo_a,n_a,mediana_a,grupo_b,n_b,mediana_b,estadistico,p_valor,tamano_efecto_r,interpretacion,p_holm,significativo_5,n,n_grupos,gl,tamano_efecto_v
+Mann-Whitney U,HHI municipal,Rural,91.0,1405.44,Urbano,6.0,718.71,421.0,0.024435738927684733,-0.5421,"Diferencia/asociacion significativa (p < 0,05)",0.09774295571073893,False,,,,
+Mann-Whitney U,Monto total adjudicado,Rural,91.0,8668845.9,Urbano,6.0,13763941.91,199.0,0.2786638413673999,0.2711,"Sin evidencia de diferencia/asociacion (p >= 0,05)",0.31806055702980407,False,,,,
+Mann-Whitney U,Numero de proveedores,Rural,91.0,23.0,Urbano,6.0,31.5,178.5,0.15903027851490203,0.3462,"Sin evidencia de diferencia/asociacion (p >= 0,05)",0.31806055702980407,False,,,,
+Mann-Whitney U,Participacion del proveedor principal,Rural,91.0,26.71,Urbano,6.0,17.5,401.0,0.05621280150253573,-0.4689,"Sin evidencia de diferencia/asociacion (p >= 0,05)",0.1686384045076072,False,,,,
+Spearman rho,HHI municipal vs Indice de atipicidad,,,,,,,0.441,6.169392734073816e-06,,"Diferencia/asociacion muy significativa (p < 0,001)",3.0846963670369085e-05,True,97.0,,,
+Spearman rho,HHI municipal vs Numero de proveedores,,,,,,,-0.6781,2.346864873738684e-14,,"Diferencia/asociacion muy significativa (p < 0,001)",1.4081189242432103e-13,True,97.0,,,
+Spearman rho,Indice de atipicidad vs Monto total,,,,,,,0.1239,0.22680503133869565,,"Sin evidencia de diferencia/asociacion (p >= 0,05)",0.4536100626773913,False,97.0,,,
+Spearman rho,Indice de atipicidad vs Intermediacion (betweenness),,,,,,,-0.1827,0.07322173703759398,,"Sin evidencia de diferencia/asociacion (p >= 0,05)",0.21966521111278192,False,97.0,,,
+Spearman rho,Desviacion de Benford (MAD) vs Indice de atipicidad,,,,,,,0.093,0.3646715986662022,,"Sin evidencia de diferencia/asociacion (p >= 0,05)",0.4536100626773913,False,97.0,,,
+Spearman rho,% contratacion directa vs Indice de atipicidad,,,,,,,0.1984,0.051344783719406616,,"Sin evidencia de diferencia/asociacion (p >= 0,05)",0.20537913487762646,False,97.0,,,
+Kruskal-Wallis,HHI municipal por provincia,,,,,,,41.076,4.759138391609502e-05,,"Diferencia/asociacion muy significativa (p < 0,001)",,,,13.0,,
+Chi-cuadrado de independencia,Ruralidad vs tipo de proceso,,,,,,,0.118,0.7310074043941356,,"Sin evidencia de diferencia/asociacion (p >= 0,05)",,,3667.0,,1.0,0.0057

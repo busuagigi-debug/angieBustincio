@@ -1,0 +1,321 @@
+{
+  "consorcios-adjudicados-organismo-especializado-para-las-contrataciones-públicas-eficientes": {
+    "title": "Consorcios Adjudicados - [Organismo Especializado para las Contrataciones Públicas Eficientes (OECE)]",
+    "notes": "",
+    "metadata_modified": "Mié, 06/17/2026 - 13:00",
+    "landing": "https://www.datosabiertos.gob.pe/dataset/consorcios-adjudicados-organismo-especializado-para-las-contrataciones-p%C3%BAblicas-eficientes",
+    "resources": [
+      {
+        "name": "Consorcios adjudicados",
+        "format": "xls",
+        "url": "https://www.datosabiertos.gob.pe/sites/default/files/Consorciosadjudicados.xls",
+        "last_modified": "Date changed  Lun, 12/09/2024 - 21:07",
+        "description": ""
+      },
+      {
+        "name": "Diccionario de Datos v1.0_Consorcios adjudicados",
+        "format": "docx",
+        "url": "https://www.datosabiertos.gob.pe/sites/default/files/Consorciosadjudicados.docx",
+        "last_modified": "Date changed  Lun, 12/09/2024 - 21:07",
+        "description": ""
+      }
+    ]
+  },
+  "proveedores-adjudicados-organismo-especializado-para-las-contrataciones-públicas-eficientes": {
+    "title": "Proveedores adjudicados - [Organismo Especializado para las Contrataciones Públicas Eficientes (OECE)]",
+    "notes": "",
+    "metadata_modified": "Mié, 06/17/2026 - 14:53",
+    "landing": "https://www.datosabiertos.gob.pe/dataset/proveedores-adjudicados-organismo-especializado-para-las-contrataciones-p%C3%BAblicas-eficientes",
+    "resources": [
+      {
+        "name": "Proveedores adjudicados ",
+        "format": "xls",
+        "url": "https://www.datosabiertos.gob.pe/sites/default/files/provedoresadjudicados.xls",
+        "last_modified": "Date changed  Lun, 04/07/2025 - 20:52",
+        "description": ""
+      },
+      {
+        "name": "Diccionario de Datos v1.0_Proveedores adjudicados",
+        "format": "docx",
+        "url": "https://www.datosabiertos.gob.pe/sites/default/files/Proveedoresadjudicados.docx",
+        "last_modified": "Date changed  Lun, 04/07/2025 - 20:50",
+        "description": ""
+      },
+      {
+        "name": "PROVEEDORES ADJUDICADOS - METADATOS - OSCE",
+        "format": "docx",
+        "url": "https://www.datosabiertos.gob.pe/sites/default/files/PROVEEDORES%20ADJUDICADOS%20-%20METADATOS%20-%20OSCE.docx",
+        "last_modified": "Date changed  Lun, 04/07/2025 - 20:50",
+        "description": ""
+      },
+      {
+        "name": "PROVEEDORES ADJUDICADOS - DICCIONARIO - OSCE",
+        "format": "xlsx",
+        "url": "https://www.datosabiertos.gob.pe/sites/default/files/PROVEEDORES%20ADJUDICADOS%20-%20DICCIONARIO%20-%20OSCE.xlsx",
+        "last_modified": "Date changed  Lun, 04/07/2025 - 20:51",
+        "description": ""
+      }
+    ]
+  },
+  "contratos-de-las-entidades-organismo-especializado-para-las-contrataciones-públicas": {
+    "title": "Contratos de las entidades-[Organismo Especializado para las Contrataciones Públicas Eficientes (OECE)]",
+    "notes": "Aquí encontrará información del contrato registrado por la Entidad, correspondiente a los procedimientos adjudicados respectivos, cuya convocatoria o invitación se realizó&nbsp;del año 2018 en adelante.",
+    "metadata_modified": "Mié, 06/17/2026 - 14:25",
+    "landing": "https://www.datosabiertos.gob.pe/dataset/contratos-de-las-entidades-organismo-especializado-para-las-contrataciones-p%C3%BAblicas",
+    "resources": [
+      {
+        "name": "Contratos",
+        "format": "html",
+        "url": "https://bi.seace.gob.pe/pentaho/api/repos/%3Apublic%3Aportal%3Adatosabiertoscontratos.html/content?userid=public&password=key",
+        "last_modified": "Date changed  Vie, 12/13/2024 - 15:18",
+        "description": "Aquí encontrará información del contrato registrado por la Entidad, correspondiente a los procedimientos adjudicados respectivos, cuya convocatoria o invitación se realizó en los años 2018 en adelante."
+      },
+      {
+        "name": "CONTRATOS DE LAS ENTIDADES - METADATOS - OSCE",
+        "format": "docx",
+        "url": "https://www.datosabiertos.gob.pe/sites/default/files/CONTRATOS%20DE%20LAS%20ENTIDADES%20-%20METADATOS%20-%20OSCE.docx",
+        "last_modified": "Date changed  Lun, 04/07/2025 - 21:50",
+        "description": ""
+      },
+      {
+        "name": "CONTRATOS DE LAS ENTIDADES - DICCIONARIO - OSCE",
+        "format": "xlsx",
+        "url": "https://www.datosabiertos.gob.pe/sites/default/files/CONTRATOS%20DE%20LAS%20ENTIDADES%20-%20DICCIONARIO%20-%20OSCE.xlsx",
+        "last_modified": "Date changed  Lun, 04/07/2025 - 21:50",
+        "description": ""
+      }
+    ]
+  },
+  "datos-de-la-adjudicación-organismo-especializado-para-las-contrataciones-públicas-eficientes": {
+    "title": "Datos de la Adjudicación-[Organismo Especializado para las Contrataciones Públicas Eficientes (OECE)]",
+    "notes": "Aqui se muestran los datos de la buena pro: el postor ganador, valor adjudicado, fechas, entre otros",
+    "metadata_modified": "Mié, 06/17/2026 - 14:28",
+    "landing": "https://www.datosabiertos.gob.pe/dataset/datos-de-la-adjudicaci%C3%B3n-organismo-especializado-para-las-contrataciones-p%C3%BAblicas-eficientes",
+    "resources": [
+      {
+        "name": "Datos de la Adjudicación",
+        "format": "html",
+        "url": "https://bi.seace.gob.pe/pentaho/api/repos/%3Apublic%3Aportal%3Adatosabiertosadjudicaciones.html/content?userid=public&password=key",
+        "last_modified": "Date changed  Vie, 12/13/2024 - 15:53",
+        "description": "Aqui se muestran los datos de la buena pro: el postor ganador, valor adjudicado, fechas, entre otros"
+      },
+      {
+        "name": "DATOS DE ADJUDICACIÓN - METADATOS - OSCE",
+        "format": "docx",
+        "url": "https://www.datosabiertos.gob.pe/sites/default/files/DATOS%20DE%20ADJUDICACI%C3%93N%20-%20METADATOS%20-%20OSCE.docx",
+        "last_modified": "Date changed  Lun, 04/07/2025 - 21:48",
+        "description": ""
+      },
+      {
+        "name": "DATOS DE ADJUDICACIÓN - DICCIONARIO - OSCE",
+        "format": "xlsx",
+        "url": "https://www.datosabiertos.gob.pe/sites/default/files/DATOS%20DE%20ADJUDICACI%C3%93N%20-%20DICCIONARIO%20-%20OSCE.xlsx",
+        "last_modified": "Date changed  Lun, 04/07/2025 - 21:48",
+        "description": ""
+      }
+    ]
+  },
+  "proveedores-y-consorcios-organismo-especializado-para-las-contrataciones-públicas-eficientes": {
+    "title": "Proveedores y Consorcios-[Organismo Especializado para las Contrataciones Públicas Eficientes (OECE)]",
+    "notes": "Se muestran los detalles de los proveedores adjudicados en procesos convocados o con invitación de los años 2018 en adelante: razón social, ubigeo, registros en el RNP, inicio y fin de vigencia.",
+    "metadata_modified": "Mié, 06/17/2026 - 14:59",
+    "landing": "https://www.datosabiertos.gob.pe/dataset/proveedores-y-consorcios-organismo-especializado-para-las-contrataciones-p%C3%BAblicas-eficientes",
+    "resources": [
+      {
+        "name": "Proveedores y Consorcios",
+        "format": "html",
+        "url": "https://bi.seace.gob.pe/pentaho/api/repos/%3Apublic%3Aportal%3Adatosabiertosproveedores.html/content?userid=public&password=key",
+        "last_modified": "Date changed  Vie, 12/13/2024 - 15:56",
+        "description": "Se muestran los detalles de los proveedores adjudicados en procesos convocados o con invitación de los años 2018 en adelante: razón social, ubigeo, registros en el RNP, inicio y fin de vigencia."
+      },
+      {
+        "name": "CONSORCIOS ADJUDICADOS - DICCIONARIO - OSCE",
+        "format": "xlsx",
+        "url": "https://www.datosabiertos.gob.pe/sites/default/files/CONSORCIOS%20ADJUDICADOS%20-%20DICCIONARIO%20-%20OSCE.xlsx",
+        "last_modified": "Date changed  Lun, 04/07/2025 - 21:00",
+        "description": ""
+      },
+      {
+        "name": "CONSORCIOS ADJUDICADOS - METADATOS - OSCE",
+        "format": "docx",
+        "url": "https://www.datosabiertos.gob.pe/sites/default/files/CONSORCIOS%20ADJUDICADOS%20-%20METADATOS%20-%20OSCE.docx",
+        "last_modified": "Date changed  Lun, 04/07/2025 - 21:01",
+        "description": ""
+      }
+    ]
+  },
+  "entidades-contratantes-organismo-especializado-para-las-contrataciones-públicas-eficientes": {
+    "title": "Entidades Contratantes-[Organismo Especializado para las Contrataciones Públicas Eficientes (OECE)]",
+    "notes": "Es la tabla maestra de entidades públicas contratantes, que cuentan con registro activo en el SEACE.",
+    "metadata_modified": "Mié, 06/17/2026 - 14:30",
+    "landing": "https://www.datosabiertos.gob.pe/dataset/entidades-contratantes-organismo-especializado-para-las-contrataciones-p%C3%BAblicas-eficientes",
+    "resources": [
+      {
+        "name": "Entidades Contratantes",
+        "format": "",
+        "url": "http://bi.seace.gob.pe/pentaho/api/repos/%3Apublic%3Aportal%3Adatosabiertosentidadescontratantes.html/content?userid=public&password=key",
+        "last_modified": "Date changed  Lun, 12/09/2024 - 21:18",
+        "description": "Es la tabla maestra de entidades públicas contratantes, que cuentan con registro activo en el SEACE."
+      },
+      {
+        "name": "ENTIDADES CONTRATANTES - DICCIONARIO - OSCE",
+        "format": "xlsx",
+        "url": "https://www.datosabiertos.gob.pe/sites/default/files/ENTIDADES%20CONTRATANTES%20-%20DICCIONARIO%20-%20OSCE.xlsx",
+        "last_modified": "Date changed  Lun, 04/07/2025 - 12:15",
+        "description": ""
+      },
+      {
+        "name": "ENTIDADES CONTRATANTES - METADATOS - OSCE",
+        "format": "docx",
+        "url": "https://www.datosabiertos.gob.pe/sites/default/files/ENTIDADES%20CONTRATANTES%20-%20METADATOS%20-%20OSCE.docx",
+        "last_modified": "Date changed  Lun, 04/07/2025 - 12:13",
+        "description": ""
+      }
+    ]
+  },
+  "registro-nacional-de-municipalidades-renamu-2023-instituto-nacional-de-estadística-e": {
+    "title": "Registro Nacional de Municipalidades (RENAMU) 2023 - [Instituto Nacional de Estadística e Informática - INEI]",
+    "notes": "Objetivo General  \n\n Disponer de información estadística de las municipalidades provinciales, distritales y de centros poblados, a fin de generar indicadores municipales que sirvan de apoyo a la gestión regional y local para la planificación y la adecuada toma de decisiones. \n\n &nbsp; \n\n  Objetivos Específicos  \n\n \n\t Disponer de un Directorio Nacional de Municipalidades Provinciales, Distritales y de Centros Poblados actualizado, que permita a las instituciones contactarse con las autoridades municipales.&nbsp; \n\t Identificar a las municipalidades que han conformado el Centro de Operaciones de Emergencia Local. \n\t Determinar las municipalidades que brindan el servicio de serenazgo, así como el equipamiento e infraestructura que dispone. \n\t Identificar a las municipalidades que tienen Ofici",
+    "metadata_modified": "Jue, 09/12/2024 - 14:38",
+    "landing": "https://www.datosabiertos.gob.pe/dataset/registro-nacional-de-municipalidades-renamu-2023-instituto-nacional-de-estad%C3%ADstica-e",
+    "resources": [
+      {
+        "name": "Diccionario de datos del Registro Nacional de Municipalidades (RENAMU) 2023",
+        "format": "pdf",
+        "url": "https://www.inei.gob.pe/media/DATOS_ABIERTOS/RENAMU/DICCIONARIO/2023/Diccionario.pdf",
+        "last_modified": "Date changed  Jue, 09/12/2024 - 14:23",
+        "description": "Diccionario de datos - RENAMU 2023"
+      },
+      {
+        "name": "Data de muestra del Registro Nacional de Municipalidades (RENAMU) 2023",
+        "format": "csv",
+        "url": "https://www.datosabiertos.gob.pe/sites/default/files/BD_Muestra_2023.csv",
+        "last_modified": "Date changed  Jue, 09/12/2024 - 14:35",
+        "description": "Data de muestra - RENAMU 2023"
+      },
+      {
+        "name": "Data completa del Registro Nacional de Municipalidades (RENAMU) 2023",
+        "format": "zip",
+        "url": "https://www.inei.gob.pe/media/DATOS_ABIERTOS/RENAMU/DATA/2023.zip",
+        "last_modified": "Date changed  Jue, 09/12/2024 - 14:38",
+        "description": "Data completa - RENAMU 2023"
+      }
+    ]
+  },
+  "registro-nacional-de-municipalidades-renamu-2024-instituto-nacional-de-estadística-e-0": {
+    "title": "Registro Nacional de Municipalidades (RENAMU) 2024 - [Instituto Nacional de Estadística e Informática - INEI]",
+    "notes": "Objetivo General  \n\n Disponer de información estadística de las municipalidades provinciales, distritales y de centros poblados, a fin de generar indicadores municipales que sirvan de apoyo a la gestión regional y local para la planificación y la adecuada toma de decisiones. \n\n &nbsp; \n\n  Objetivos Específicos  \n\n \n\t Disponer de un Directorio Nacional de Municipalidades Provinciales, Distritales y de Centros Poblados actualizado, que permita a las instituciones contactarse con las autoridades municipales.&nbsp; \n\t Identificar a las municipalidades que han conformado el Centro de Operaciones de Emergencia Local. \n\t Determinar las municipalidades que brindan el servicio de serenazgo, así como el equipamiento e infraestructura que dispone. \n\t Identificar a las municipalidades que tienen Ofici",
+    "metadata_modified": "Jue, 06/05/2025 - 11:58",
+    "landing": "https://www.datosabiertos.gob.pe/dataset/registro-nacional-de-municipalidades-renamu-2024-instituto-nacional-de-estad%C3%ADstica-e-0",
+    "resources": [
+      {
+        "name": "Diccionario de datos del Registro Nacional de Municipalidades (RENAMU) 2024",
+        "format": "pdf",
+        "url": "https://www.inei.gob.pe/media/DATOS_ABIERTOS/RENAMU/DICCIONARIO/2024/Diccionario.pdf",
+        "last_modified": "Date changed  Jue, 06/05/2025 - 11:58",
+        "description": "Diccionario de datos - RENAMU 2024"
+      },
+      {
+        "name": "Data de muestra del Registro Nacional de Municipalidades (RENAMU) 2024",
+        "format": "csv",
+        "url": "https://www.datosabiertos.gob.pe/sites/default/files/BD_Muestra_2024_0.csv",
+        "last_modified": "Date changed  Jue, 06/05/2025 - 11:58",
+        "description": "Data de muestra - RENAMU 2024"
+      },
+      {
+        "name": "Data completa del Registro Nacional de Municipalidades (RENAMU) 2024",
+        "format": "zip",
+        "url": "https://www.inei.gob.pe/media/DATOS_ABIERTOS/RENAMU/DATA/2024.zip",
+        "last_modified": "Date changed  Jue, 06/05/2025 - 11:58",
+        "description": "Data completa - RENAMU 2024"
+      }
+    ]
+  },
+  "procesos-de-contratación-directa-–-organismo-especializado-para-las-contrataciones-públicas": {
+    "title": "PROCESOS DE CONTRATACIÓN DIRECTA – [Organismo Especializado para las Contrataciones Públicas Eficientes - OECE]",
+    "notes": "",
+    "metadata_modified": "Vie, 10/10/2025 - 08:47",
+    "landing": "https://www.datosabiertos.gob.pe/dataset/procesos-de-contrataci%C3%B3n-directa-%E2%80%93-organismo-especializado-para-las-contrataciones-p%C3%BAblicas",
+    "resources": [
+      {
+        "name": "DICCIONARIO DE DATOS - PROCESOS DE CONTRATACIÓN DIRECTA",
+        "format": "xlsx",
+        "url": "https://www.datosabiertos.gob.pe/sites/default/files/DiccionarioContrataci%C3%B3nDirecta_0.xlsx",
+        "last_modified": "Date changed  Vie, 10/17/2025 - 09:30",
+        "description": ""
+      },
+      {
+        "name": "METADATOS - PROCESOS DE CONTRATACIÓN DIRECTA ",
+        "format": "docx",
+        "url": "https://www.datosabiertos.gob.pe/sites/default/files/PROCESOS%20CONTRATACIONDIRECTA%20-%20METADATOS%20-%20OECE.docx",
+        "last_modified": "Date changed  Vie, 10/10/2025 - 08:47",
+        "description": ""
+      },
+      {
+        "name": "PROCESOS DE CONTRATACIÓN DIRECTA",
+        "format": "html",
+        "url": "https://bi.seace.gob.pe/pentaho/api/repos/%3Apublic%3Aportal%3Adataset.html/content?userid=public&password=key&pagina=directa",
+        "last_modified": "Date changed  Vie, 10/10/2025 - 08:47",
+        "description": ""
+      }
+    ]
+  },
+  "registro-nacional-de-municipalidades-renamu-2025-instituto-nacional-de-estadística-e": {
+    "title": "Registro Nacional de Municipalidades (RENAMU) 2025 - [Instituto Nacional de Estadística e Informática - INEI]",
+    "notes": "Objetivo General  \n\n Disponer de información estadística de las municipalidades provinciales, distritales y de centros poblados, a fin de generar indicadores municipales que sirvan de apoyo a la gestión regional y local para la planificación y la adecuada toma de decisiones. \n\n &nbsp; \n\n  Objetivos Específicos  \n\n \n\t Disponer de un Directorio Nacional de Municipalidades Provinciales, Distritales y de Centros Poblados actualizado, que permita a las instituciones contactarse con las autoridades municipales.&nbsp; \n\t Identificar a las municipalidades que han conformado el Centro de Operaciones de Emergencia Local. \n\t Determinar las municipalidades que brindan el servicio de serenazgo, así como el equipamiento e infraestructura que dispone. \n\t Identificar a las municipalidades que tienen Ofici",
+    "metadata_modified": "Jue, 10/30/2025 - 16:43",
+    "landing": "https://www.datosabiertos.gob.pe/dataset/registro-nacional-de-municipalidades-renamu-2025-instituto-nacional-de-estad%C3%ADstica-e",
+    "resources": [
+      {
+        "name": "Diccionario de datos del Registro Nacional de Municipalidades (RENAMU) 2025",
+        "format": "pdf",
+        "url": "https://proyectos.inei.gob.pe/iinei/srienaho/Descarga/DocumentosMetodologicos/2025-142/Diccionario_Anexo01.pdf",
+        "last_modified": "Date changed  Jue, 10/30/2025 - 16:35",
+        "description": "Diccionario de datos - RENAMU 2025"
+      },
+      {
+        "name": "Data de muestra del Registro Nacional de Municipalidades (RENAMU) 2025",
+        "format": "csv",
+        "url": "https://www.datosabiertos.gob.pe/sites/default/files/BD_Muestra_2025.csv",
+        "last_modified": "Date changed  Jue, 10/30/2025 - 16:40",
+        "description": "Data de muestra - RENAMU 2025"
+      },
+      {
+        "name": "Data completa del Registro Nacional de Municipalidades (RENAMU) 2025",
+        "format": "zip",
+        "url": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/CSV/984-Modulo1963.zip",
+        "last_modified": "Date changed  Jue, 10/30/2025 - 16:43",
+        "description": "Data completa - RENAMU 2025"
+      }
+    ]
+  },
+  "directorio-nacional-de-municipalidades-de-centros-poblados-renamu-2025-instituto-nacional-de": {
+    "title": "Directorio Nacional de Municipalidades de Centros Poblados - RENAMU 2025 - [Instituto Nacional de Estadística e Informática - INEI]",
+    "notes": "Objetivo general  \n\n Disponer de información estadística de las municipalidades de centros poblados, a fin de generar indicadores municipales que sirvan de apoyo a la gestión regional y local para la planificación y la adecuada toma de decisiones. \n\n  Objetivos específicos  \n\n ✓ Conocer la cantidad de personal que disponen las municipalidades, por sexo y condición laboral. \n\n ✓ Identificar&nbsp;cuantos Centros poblados&nbsp;y municipalidades cuentan con acceso a internet. \n\n ✓ Conocer la cantidad de inscripciones de hechos vitales en la Oficina de Registro y Estado Civil. \n\n ✓ Identificar a las municipalidades que brindan el servicio de recojo de residuos sólidos, frecuencia de recojo y destino final de los residuos. \n\n ✓ Obtener el número de municipalidades que recaudan renta y brindan&nb",
+    "metadata_modified": "Lun, 07/20/2026 - 23:36",
+    "landing": "https://www.datosabiertos.gob.pe/dataset/directorio-nacional-de-municipalidades-de-centros-poblados-renamu-2025-instituto-nacional-de",
+    "resources": [
+      {
+        "name": "Diccionario de datos del Directorio Nacional de Municipalidades de Centros Poblados - RENAMU 2025",
+        "format": "pdf",
+        "url": "https://proyectos.inei.gob.pe/iinei/srienaho/Descarga/DocumentosMetodologicos/2025-62/Diccionario_de_Datos_2025.pdf",
+        "last_modified": "Date changed  Lun, 07/20/2026 - 23:36",
+        "description": "Diccionario de datos&nbsp;"
+      },
+      {
+        "name": "Data de muestra del Directorio Nacional de Municipalidades de Centros Poblados - RENAMU 2025",
+        "format": "csv",
+        "url": "https://www.datosabiertos.gob.pe/sites/default/files/BD_Muestra_MCP_2025.csv",
+        "last_modified": "Date changed  Lun, 07/20/2026 - 23:36",
+        "description": "Data de muestra&nbsp;"
+      },
+      {
+        "name": "Data completa del Directorio Nacional de Municipalidades de Centros Poblados - RENAMU 2025",
+        "format": "zip",
+        "url": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/CSV/985-Modulo1964.zip",
+        "last_modified": "Date changed  Lun, 07/20/2026 - 23:36",
+        "description": "Data completa"
+      }
+    ]
+  }
+}
